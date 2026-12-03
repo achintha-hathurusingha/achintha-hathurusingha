@@ -29,7 +29,7 @@ RKE2 Kubernetes on vSphere with Harbor and Trivy, Longhorn, MetalLB, Gitea Actio
 `Kubernetes` `GitOps` `VMware` `Crossplane`
 
 **[mcp-vcenter-agent](https://github.com/achintha-hathurusingha/mcp-vcenter-agent)**: *(in progress)* Natural-language vCenter operations agent<br>
-LangGraph agent with MCP tools over pyVmomi and human approval for risky actions. FastAPI and Next.js, deployed on RKE2.<br>
+LangGraph agent over a 36-tool vCenter registry (pyVmomi), with a safety layer that blocks destructive actions. FastAPI and Next.js, shipped to RKE2 with GitHub Actions and Argo CD.<br>
 `LangGraph` `MCP` `FastAPI` `Next.js`
 
 ---
