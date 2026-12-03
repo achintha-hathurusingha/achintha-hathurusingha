@@ -36,7 +36,7 @@ LangGraph agent with MCP tools over pyVmomi and human approval for risky actions
 
 ### Toolbox
 
-**ML / CV:** Python · PyTorch · OpenCV · LangChain / LangGraph
-**Backend:** FastAPI · TypeScript / Node.js · PostgreSQL
-**Infrastructure:** Linux (RHEL) · Docker · Kubernetes (RKE2) · Argo CD · VMware vSphere · AWS (EC2)
+**ML / CV:** Python · PyTorch · OpenCV · LangChain / LangGraph<br>
+**Backend:** FastAPI · TypeScript / Node.js · PostgreSQL<br>
+**Infrastructure:** Linux (RHEL) · Docker · Kubernetes (RKE2) · Argo CD · VMware vSphere · AWS (EC2)<br>
 **Embedded:** C++ · Arduino
