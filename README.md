@@ -4,17 +4,13 @@ Electronic & Telecommunication Engineering undergraduate at the **University of 
 
 I work where **computer vision meets real deployment**: training deep-learning models, then making them small and fast enough to run on edge hardware, and building the infrastructure they run on.
 
-- 🔬 **Final-year research:** distilling a 29M-parameter transformer for all-in-one image restoration into a CNN that runs on mobile NPUs
+- 🔬 **Final-year research:** image restoration on mobile phones (paper under review)
 - 🛠️ **Infrastructure:** Linux, VMware vSphere and Kubernetes platforms
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/achintha-rukshan-583671344/) · achinthar456@gmail.com
 
 ---
 
 ### Featured work
-
-**[fyp-adair-distill](https://github.com/achintha-hathurusingha/fyp-adair-distill)**: Edge-deployable all-in-one image restoration (denoise, derain, dehaze)<br>
-Cross-architecture knowledge distillation from [AdaIR](https://github.com/c-yn/AdaIR) (ICLR 2025) into NAFNet, targeting INT8 deployment on Qualcomm QNN, TFLite and Jetson TensorRT. Config-driven, seeded and test-gated experiment pipeline, with an NPU operator sweep confirming zero CPU fallback.<br>
-`PyTorch` `Knowledge Distillation` `ONNX / QNN` `Computer Vision`
 
 **[AgroAi](https://github.com/achintha-hathurusingha/AgroAi)**: Can retrieval-augmented generation make vision-language models better at diagnosing crop disease?<br>
 Built a multimodal RAG pipeline over a 17.5k-fact agricultural corpus, then traced its failures with oracle retrieval and an error taxonomy. Switching to cross-modal (SigLIP) visual retrieval raised accuracy about four times over text RAG.<br>
